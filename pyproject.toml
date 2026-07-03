@@ -1,0 +1,13 @@
+[project]
+name = "bta"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "gurobipy>=13.0.2",
+    "matplotlib>=3.11.0",
+    "numpy>=2.5.0",
+    "pandas>=3.0.3",
+    "pyomo>=6.10.1",
+    "scikit-learn>=1.9.0",
+    "xgboost>=3.3.0",
+]
